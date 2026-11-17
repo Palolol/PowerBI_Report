@@ -14,5 +14,6 @@
   },
   "features": {
     "ghcr.io/devcontainers/features/sshd:1": { "version": "latest" }
-  }
+  },
+  "postStartCommand": "nohup socat TCP-LISTEN:1433,fork,reuseaddr TCP:db:1433 >/dev/null 2>&1 &"
 }

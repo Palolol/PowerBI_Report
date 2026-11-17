@@ -17,4 +17,6 @@ RUN mkdir -p /usr/local/lib/docker/cli-plugins \
     -o /usr/local/lib/docker/cli-plugins/docker-compose \
     && chmod +x /usr/local/lib/docker/cli-plugins/docker-compose
 
+RUN apt-get update && apt-get install -y socat && rm -rf /var/lib/apt/lists/*
+
 CMD ["sleep", "infinity"]
