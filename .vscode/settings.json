@@ -1,0 +1,5 @@
+{
+    "dataworkspace.excludedProjects": [
+        "PowerBi/PowerBi.sqlproj"
+    ]
+}
