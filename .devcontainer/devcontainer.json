@@ -11,5 +11,8 @@
   "forwardPorts": ["db:1433"],
   "portsAttributes": {
     "db:1433": { "label": "SQL Server" }
+  },
+  "features": {
+    "ghcr.io/devcontainers/features/sshd:1": { "version": "latest" }
   }
 }

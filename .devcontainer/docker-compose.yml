@@ -8,7 +8,7 @@ services:
       - /var/run/docker.sock:/var/run/docker.sock
     command: sleep infinity
     environment:
-      ConnectionStrings__DefaultConnection: "Server=db,1433;Database=NineCafeDb;User Id=sa;Password=Dev_Passw0rd!2026;TrustServerCertificate=true;MultipleActiveResultSets=true"
+      ConnectionStrings__DefaultConnection: "Server=db,1433;Database=PowerBI;User Id=sa;Password=Dev_Passw0rd!2026;TrustServerCertificate=true;MultipleActiveResultSets=true"
     depends_on:
       - db
 
