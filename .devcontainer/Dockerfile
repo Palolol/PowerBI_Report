@@ -4,12 +4,6 @@ FROM mcr.microsoft.com/devcontainers/base:bookworm
 RUN rm -f /etc/apt/sources.list.d/yarn.list \
     && rm -f /etc/apt/trusted.gpg.d/yarn.gpg || true
 
-# Node.js installation
-ARG NODE_VERSION=22.11.0
-RUN curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.gz" \
-    | tar -xz -C /usr/local --strip-components=1 \
-    && node -v && npm -v
-
 # Install Docker CLI binaries directly (bypasses apt repo issues)
 ARG DOCKER_VERSION=27.3.1
 RUN curl -fsSL "https://download.docker.com/linux/static/stable/x86_64/docker-${DOCKER_VERSION}.tgz" \
