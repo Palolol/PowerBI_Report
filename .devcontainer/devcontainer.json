@@ -8,8 +8,8 @@
       "extensions": ["ms-mssql.mssql"]
     }
   },
-  "forwardPorts": [1433],
+  "forwardPorts": ["db:1433"],
   "portsAttributes": {
-    "1433": { "label": "SQL Server" }
+    "db:1433": { "label": "SQL Server" }
   }
 }
