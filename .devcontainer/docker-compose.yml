@@ -27,6 +27,7 @@ services:
       timeout: 5s
       retries: 20
       start_period: 60s
+      
   ngrok:
     image: ngrok/ngrok:latest
     command: tcp db:1433 --region ap
